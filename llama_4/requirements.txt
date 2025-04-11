@@ -1,0 +1,8 @@
+tinygrad
+pandas
+tiktoken
+tokenizers
+pyvista
+datasets
+memory-profiler
+matplotlib

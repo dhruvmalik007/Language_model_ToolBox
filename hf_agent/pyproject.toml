@@ -1,0 +1,12 @@
+[project]
+name = "hf_agent_course"
+version = "0.0.1"
+description = "adding my notes for hf agent course",
+members = [
+  "notes/*", "src/*"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "transformers"
+]
