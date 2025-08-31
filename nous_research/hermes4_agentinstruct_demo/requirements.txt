@@ -1,0 +1,8 @@
+datasets>=2.20.0
+langchain>=0.2.10
+langchain-community>=0.2.10
+langchain-openai>=0.1.22
+transformers>=4.43.3
+sentence-transformers>=3.0.1
+numpy>=1.26.4
+scikit-learn>=1.4.2
