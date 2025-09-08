@@ -1,0 +1,4 @@
+jax
+## in case of nvidia / google TPU
+##jax[cuda12]
+##jax[tpu]
